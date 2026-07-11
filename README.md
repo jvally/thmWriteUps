@@ -1,2 +1,3 @@
 # thmWriteUps
-Here i explain my thought process and things i learn while doing tryhackme rooms and porvide writeups
+Follow along as I do tryhackme challenges and learn new things everyday
+!
